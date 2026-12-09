@@ -96,7 +96,7 @@ flowchart LR
 ```bash
 brew install whisper-cpp ffmpeg
 # Claude Code 用户：clone 进 skills 目录即自动识别
-git clone https://github.com/tengfei0114us/meeting-scribe.git ~/.claude/skills/meeting-scribe
+git clone https://github.com/tengfei0114us/tengfei-meeting-scribe.git ~/.claude/skills/meeting-scribe
 # 其他助手：clone 到任意位置，让助手读仓库里的 SKILL.md（或在 AGENTS.md 里引用它）
 ~/.claude/skills/meeting-scribe/bin/download-model.sh large-v3-turbo   # 约1.6GB；大陆网络加 --mirror
 ```
